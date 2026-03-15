@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "id": 1773563450938,
+      "name": "test",
+      "email": "test@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1773564295774,
+      "name": "as",
+      "email": "as@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1773567788672,
+      "name": "Sanjib",
+      "email": "sanjib@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": 1773587722279,
+      "name": "test1",
+      "email": "testt@gmail.com",
+      "password": "123456"
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1773586970687,
+      "title": "Room Rent",
+      "amount": "6000",
+      "category": "Bills",
+      "date": "2026-03-15"
+    }
+  ]
+}
